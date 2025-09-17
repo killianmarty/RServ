@@ -4,6 +4,13 @@
 
 ## Installation
 
+First, ensure all the dependecies are installed:
+- python3
+- python3 http.server module
+- cloudflared
+- localtunnel
+
+
 ```bash
 git clone https://github.com/killianmarty/RServ
 cd RServ
